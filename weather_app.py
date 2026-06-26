@@ -273,4 +273,3 @@ if __name__ == "__main__":
 
 
 
-print(fetch_weather(6.45, 3.39))
